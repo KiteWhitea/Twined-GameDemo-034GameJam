@@ -1,6 +1,6 @@
 # Twined
 A game project for the 034 GameJam in March, 2026
-游戏名称 | 034 Game Jam
+游戏名称 | Twined
 
 项目简介
 
